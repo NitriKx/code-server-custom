@@ -1,4 +1,4 @@
-FROM linuxserver/code-server:4.127.0
+FROM linuxserver/code-server:4.151.0
 
 # Set environment variables
 ENV NODE_MAJOR=24
